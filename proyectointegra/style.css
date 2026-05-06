@@ -1,0 +1,220 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #2e7d32 0%, #1b5e20 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Contenedor principal */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 30px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+/* Encabezado */
+.header {
+    background: linear-gradient(135deg, #6d4c41 0%, #5d4037 100%);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 1.1rem;
+    opacity: 0.95;
+}
+
+.haba-icon {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+style.css 7
+
+/* Contenido */
+.content {
+    padding: 30px;
+}
+
+/* Tarjetas de información */
+.card {
+    background: #f9f5eb;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-left: 8px solid #6d4c41;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    color: #5d4037;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.card h2 span {
+    font-size: 1.8rem;
+}
+
+/* Datos curiosos (grid) */
+.datos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.dato {
+    background: #e8f5e9;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.dato:hover {
+    transform: scale(1.02);
+}
+
+.dato .emoji {
+    font-size: 2rem;
+}
+
+8 .dato h3 {
+    color: #5d4037;
+    margin: 10px 0;
+}
+
+/* Pasos de siembra */
+.pasos {
+    list-style: none;
+}
+
+.pasos li {
+    background: white;
+    margin: 12px 0;
+    padding: 15px 20px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.paso-numero {
+    background: #6d4c41;
+    color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Tabla de cuidados */
+.tabla-cuidados {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.tabla-cuidados th,
+.tabla-cuidados td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+9 .tabla -cuidados th {
+    background: #5d4037;
+    color: white;
+}
+
+.tabla -cuidados tr:hover {
+    background: #f5f5f5;
+}
+
+/* Beneficios */
+.beneficios -lista {
+
+    list -style: none;
+    margin -top: 10px;
+}
+
+.beneficios -lista li {
+    background: white;
+    margin: 10px 0;
+    padding: 12px 20px;
+    border -radius: 15px;
+    display: flex;
+    align -items: center;
+    gap: 12px;
+}
+
+/* Footer */
+.footer {
+    background: #2c3e50;
+    color: white;
+    text -align: center;
+    padding: 20px;
+    font -size: 0.9rem;
+}
+
+.footer a {
+    color: #f5a623;
+    text -decoration: none;
+}
+
+/* Botón de regreso */
+.btn -volver {
+    display: inline -block;
+    background: #6d4c41;
+    color: white;
+    padding: 10px 25px;
+    border -radius: 30px;
+    text -decoration: none;
+    margin -top: 20px;
+    transition: background 0.3s;
+}
+
+10 .btn-volver:hover {
+    background: #5d4037;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 1.5rem;
+    }
+
+    .content {
+        padding: 20px;
+    }
+
+    .pasos li {
+        flex-direction: column;
+        text-align: center;
+    }
+}
